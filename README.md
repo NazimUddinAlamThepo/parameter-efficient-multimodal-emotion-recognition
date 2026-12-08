@@ -12,6 +12,11 @@ This repository contains the code, executed notebooks, per-fold results and addi
 The notebooks are kept exactly as they were run, with their outputs, so that every value and figure reported in the
 thesis can be traced to the cell that produced it.
 
+**Documents**
+
+- [Final thesis book (PDF)](docs/Thesis_Book_2003099.pdf)
+- [Final review report: review comments, revisions and additional experiments (PDF)](docs/Final_Review_Report_Revisions.pdf)
+
 ---
 
 ## 1. Overview
@@ -47,6 +52,7 @@ the base paper's architecture (Mocanu et al., 2023: ≥ 56.24M). The full analys
 ## 3. Repository structure
 
 ```
+docs/             final thesis book and final review report (PDF)
 notebooks/
   01_data_preparation/        modality separation, face-frame extraction, audio extraction, metadata
   02_unimodal_training/       visual branch, audio branches (scratch CRNN, EfficientNet-B0, Wav2Vec2)
