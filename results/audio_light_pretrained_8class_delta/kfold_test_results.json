@@ -1,0 +1,29 @@
+{
+  "task": "8-class RAVDESS (neutral restored) -- EfficientNet-B0-pretrained CNN on log-mel+delta+delta2 (replacing naive 3x channel duplication) + BiGRU, with waveform-level augmentation (speed perturbation, gain, shift, noise). Same hyperparameters as the baseline 8-class run (results/audio_light_pretrained_8class), only the input feature scheme changed.",
+  "n_folds": 6,
+  "seed": 42,
+  "baseline_8class_for_comparison": {
+    "test_acc_mean": 0.5521,
+    "test_acc_std": 0.0418,
+    "test_auc_mean": 0.8913
+  },
+  "backbones": {
+    "efficientnet_b0": {
+      "params_m": 5.71,
+      "test_acc_mean": 0.5444,
+      "test_acc_std": 0.0392,
+      "test_f1_mean": 0.5301,
+      "test_auc_mean": 0.8802,
+      "overfit_gap_mean": 0.031,
+      "per_fold_acc": [
+        0.5667,
+        0.6208,
+        0.5333,
+        0.5167,
+        0.525,
+        0.5042
+      ]
+    }
+  },
+  "best_backbone": "efficientnet_b0"
+}

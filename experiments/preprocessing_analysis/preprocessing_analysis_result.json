@@ -1,0 +1,39 @@
+{
+  "normalised_range_per_channel": {
+    "R": [
+      -2.1179,
+      2.2489
+    ],
+    "G": [
+      -2.0357,
+      2.4286
+    ],
+    "B": [
+      -1.8044,
+      2.64
+    ]
+  },
+  "normalised_range_overall": [
+    -2.1179,
+    2.64
+  ],
+  "mask_bands": [
+    {
+      "rows": "0-49",
+      "weight": 0.75
+    },
+    {
+      "rows": "50-189",
+      "weight": 1.0
+    },
+    {
+      "rows": "190-223",
+      "weight": 0.75
+    }
+  ],
+  "eye_mouth_boost_cancelled_by_clamp": true,
+  "jitter_saturates": {
+    "250_x_brightness_1.3": 255,
+    "5_in_5/250_image_x_contrast_1.3": 0
+  }
+}

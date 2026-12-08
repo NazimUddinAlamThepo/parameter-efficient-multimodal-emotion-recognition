@@ -1,0 +1,31 @@
+{
+  "n_clips": 96,
+  "n_folds": 6,
+  "n_predictions": 576,
+  "distribution_pct": {
+    "calm": 46.7,
+    "sad": 34.2,
+    "angry": 11.98,
+    "surprised": 5.56,
+    "fear": 1.39,
+    "disgust": 0.17
+  },
+  "distribution_count": {
+    "calm": 269,
+    "sad": 197,
+    "angry": 69,
+    "surprised": 32,
+    "fear": 8,
+    "disgust": 1
+  },
+  "mean_prob_per_class": {
+    "calm": 0.3672569821210345,
+    "happy": 0.031376419154791314,
+    "sad": 0.30020867405983154,
+    "angry": 0.13564507881286167,
+    "fear": 0.052831197006323945,
+    "disgust": 0.02654503398945154,
+    "surprised": 0.08613661647945668
+  },
+  "mean_confidence": 0.5651626954010377
+}

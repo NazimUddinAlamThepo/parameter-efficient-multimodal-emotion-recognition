@@ -1,0 +1,22 @@
+# Versions used for the thesis runs (Python 3.13, CUDA 12.8).
+# For GPU builds of torch/torchvision/torchaudio see https://pytorch.org/get-started/locally/
+torch==2.11.0
+torchvision==0.26.0
+torchaudio==2.11.0
+transformers==5.9.0        # Wav2Vec2 audio baseline only
+timm==1.0.27
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.8.0
+librosa==0.10.2
+soundfile==0.13.1
+opencv-python==4.13.0.92
+mediapipe==0.10.35         # face landmarks in data preparation
+pillow==11.3.0
+matplotlib==3.10.9
+seaborn==0.13.2
+tqdm==4.67.3
+jupyter==1.1.1
+ipykernel==7.2.0
+reportlab==5.1.0           # builds the additional-experiments PDF report

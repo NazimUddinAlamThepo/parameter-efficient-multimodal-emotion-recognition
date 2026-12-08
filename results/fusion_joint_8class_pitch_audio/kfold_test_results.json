@@ -1,0 +1,61 @@
+{
+  "model": "End-to-end joint fine-tuning -- ResNet18+BiGRU visual & EfficientNet-B0+BiGRU audio (pitch-fused, late layers unfrozen) + Concat head, trained jointly. 8-class RAVDESS (neutral restored), 6-fold actor-independent CV. Audio initialized from the pitch-fusion checkpoint (results/audio_light_pretrained_8class_pitch), not baseline.",
+  "n_folds": 6,
+  "seed": 42,
+  "params_m": 17.46,
+  "reference_runs_not_directly_comparable": {
+    "fusion_8class_baseline_audio": {
+      "test_acc": 0.7333,
+      "test_auc": 0.9655,
+      "gap": 0.0052
+    },
+    "light_joint_7class": {
+      "test_acc": 0.7939,
+      "test_auc": 0.9722,
+      "gap": -0.0046
+    }
+  },
+  "test_acc_mean": 0.7438,
+  "test_acc_std": 0.0232,
+  "test_f1_mean": 0.7372,
+  "test_auc_mean": 0.967,
+  "overfit_gap_mean": -0.0124,
+  "per_fold": [
+    {
+      "fold": 0,
+      "test_acc": 0.7417,
+      "test_auc": 0.9693,
+      "overfit_gap": -0.0926
+    },
+    {
+      "fold": 1,
+      "test_acc": 0.7375,
+      "test_auc": 0.9709,
+      "overfit_gap": 0.0342
+    },
+    {
+      "fold": 2,
+      "test_acc": 0.775,
+      "test_auc": 0.9641,
+      "overfit_gap": -0.0066
+    },
+    {
+      "fold": 3,
+      "test_acc": 0.7083,
+      "test_auc": 0.9513,
+      "overfit_gap": 0.0101
+    },
+    {
+      "fold": 4,
+      "test_acc": 0.7708,
+      "test_auc": 0.9748,
+      "overfit_gap": -0.0145
+    },
+    {
+      "fold": 5,
+      "test_acc": 0.7292,
+      "test_auc": 0.9712,
+      "overfit_gap": -0.0052
+    }
+  ]
+}

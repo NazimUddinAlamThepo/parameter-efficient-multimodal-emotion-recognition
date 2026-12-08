@@ -1,0 +1,7 @@
+{
+  "model": "VisualCRNN (ResNet18 + BiGRU)",
+  "test_acc": 0.4911,
+  "test_f1": 0.4966,
+  "test_auc": 0.907,
+  "best_val_auc": 0.9363
+}

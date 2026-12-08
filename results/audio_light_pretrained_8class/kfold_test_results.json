@@ -1,0 +1,24 @@
+{
+  "task": "8-class RAVDESS (neutral restored) -- EfficientNet-B0-pretrained CNN on log-mel + BiGRU, with waveform-level augmentation (speed perturbation, gain, shift, noise). Same recipe as the 7-class ablation winner, no backbone re-ablation.",
+  "n_folds": 6,
+  "seed": 42,
+  "backbones": {
+    "efficientnet_b0": {
+      "params_m": 5.71,
+      "test_acc_mean": 0.5521,
+      "test_acc_std": 0.0418,
+      "test_f1_mean": 0.5316,
+      "test_auc_mean": 0.8913,
+      "overfit_gap_mean": 0.0035,
+      "per_fold_acc": [
+        0.5208,
+        0.5667,
+        0.5,
+        0.525,
+        0.625,
+        0.575
+      ]
+    }
+  },
+  "best_backbone": "efficientnet_b0"
+}

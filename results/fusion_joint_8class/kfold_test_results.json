@@ -1,0 +1,56 @@
+{
+  "model": "End-to-end joint fine-tuning -- ResNet18+BiGRU visual & EfficientNet-B0+BiGRU audio (late layers unfrozen) + Concat head, trained jointly. 8-class RAVDESS (neutral restored), 6-fold actor-independent CV.",
+  "n_folds": 6,
+  "seed": 42,
+  "params_m": 17.46,
+  "reference_7class_not_comparable": {
+    "light_joint_7class": {
+      "test_acc": 0.7939,
+      "test_auc": 0.9722,
+      "gap": -0.0046
+    }
+  },
+  "test_acc_mean": 0.7333,
+  "test_acc_std": 0.0236,
+  "test_f1_mean": 0.7236,
+  "test_auc_mean": 0.9655,
+  "overfit_gap_mean": 0.0052,
+  "per_fold": [
+    {
+      "fold": 0,
+      "test_acc": 0.7083,
+      "test_auc": 0.9642,
+      "overfit_gap": 0.0043
+    },
+    {
+      "fold": 1,
+      "test_acc": 0.7375,
+      "test_auc": 0.9664,
+      "overfit_gap": 0.0061
+    },
+    {
+      "fold": 2,
+      "test_acc": 0.7625,
+      "test_auc": 0.9609,
+      "overfit_gap": -0.0063
+    },
+    {
+      "fold": 3,
+      "test_acc": 0.6958,
+      "test_auc": 0.954,
+      "overfit_gap": 0.0021
+    },
+    {
+      "fold": 4,
+      "test_acc": 0.7458,
+      "test_auc": 0.9737,
+      "overfit_gap": 0.0285
+    },
+    {
+      "fold": 5,
+      "test_acc": 0.75,
+      "test_auc": 0.9741,
+      "overfit_gap": -0.0037
+    }
+  ]
+}

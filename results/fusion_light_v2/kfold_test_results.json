@@ -1,0 +1,91 @@
+{
+  "model": "Lightweight fusion v2 -- Concat fusion on frozen VisualCRNN (ResNet18+BiGRU) + EfficientNet-B0 log-mel audio encoder. 6-fold actor-independent CV.",
+  "n_folds": 6,
+  "seed": 42,
+  "parameters": {
+    "visual_resnet18_bigru": "11.67M",
+    "audio_efficientnet_b0": "5.71M",
+    "fusion_head": "0.08M",
+    "total": "17.46M"
+  },
+  "comparison": {
+    "full_wav2vec2": {
+      "params_m": 107.24,
+      "test_acc": 0.8229,
+      "test_auc": 0.9727,
+      "gap": 0.0163
+    },
+    "light_v1_crnn": {
+      "params_m": 12.66,
+      "test_acc": 0.7537,
+      "test_auc": 0.9587,
+      "gap": 0.0346
+    },
+    "light_v2_effnet": {
+      "params_m": 17.46,
+      "test_acc": 0.779,
+      "test_auc": 0.9652,
+      "gap": -0.0032
+    }
+  },
+  "unimodal_audio_branches": {
+    "audio_crnn_scratch": {
+      "params_m": 0.91,
+      "test_acc": 0.5164
+    },
+    "efficientnet_b0": {
+      "params_m": 5.71,
+      "test_acc": 0.5915
+    },
+    "wav2vec2": {
+      "params_m": 95.48,
+      "test_acc": 0.6897
+    }
+  },
+  "test_acc_mean": 0.779,
+  "test_acc_std": 0.0392,
+  "test_f1_mean": 0.7755,
+  "test_auc_mean": 0.9652,
+  "test_auc_std": 0.0088,
+  "overfit_gap_mean": -0.0032,
+  "overfit_gap_std": 0.0329,
+  "pooled_acc": 0.779,
+  "per_fold": [
+    {
+      "fold": 0,
+      "test_acc": 0.8214,
+      "test_auc": 0.9744,
+      "overfit_gap": 0.0072
+    },
+    {
+      "fold": 1,
+      "test_acc": 0.8304,
+      "test_auc": 0.9793,
+      "overfit_gap": -0.025
+    },
+    {
+      "fold": 2,
+      "test_acc": 0.7411,
+      "test_auc": 0.9567,
+      "overfit_gap": 0.0504
+    },
+    {
+      "fold": 3,
+      "test_acc": 0.7679,
+      "test_auc": 0.959,
+      "overfit_gap": -0.0043
+    },
+    {
+      "fold": 4,
+      "test_acc": 0.7902,
+      "test_auc": 0.9651,
+      "overfit_gap": -0.0569
+    },
+    {
+      "fold": 5,
+      "test_acc": 0.7232,
+      "test_auc": 0.9567,
+      "overfit_gap": 0.0093
+    }
+  ]
+}

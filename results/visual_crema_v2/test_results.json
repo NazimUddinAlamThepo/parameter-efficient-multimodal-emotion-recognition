@@ -1,0 +1,23 @@
+{
+  "dataset": "CREMA-D",
+  "model": "ResNet18 (FULL backbone fine-tuned, lighter reg) + BiGRU, mean-pooled",
+  "protocol": "single actor-independent split (65/13/13 actors), seed=42",
+  "n_classes": 6,
+  "classes": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad"
+  ],
+  "test_acc": 0.6685,
+  "test_f1": 0.6575,
+  "test_auc": 0.9193,
+  "overfit_gap": 0.0105,
+  "v1_layer34only_reference": {
+    "test_acc": 0.7005,
+    "test_auc": 0.9258,
+    "overfit_gap": -0.0092
+  }
+}

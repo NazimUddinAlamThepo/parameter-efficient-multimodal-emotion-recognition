@@ -1,0 +1,52 @@
+{
+  "task": "Lightweight audio branch -- ImageNet-pretrained CNN on log-mel + BiGRU, with waveform-level augmentation (speed perturbation, gain, shift, noise).",
+  "n_folds": 6,
+  "seed": 42,
+  "baselines": {
+    "audio_crnn_from_scratch": {
+      "params_m": 0.91,
+      "test_acc": 0.5164,
+      "test_auc": 0.8514
+    },
+    "wav2vec2_bigru": {
+      "params_m": 95.48,
+      "test_acc": 0.6897,
+      "test_auc": 0.9342
+    }
+  },
+  "backbones": {
+    "mobilenet_v3_small": {
+      "params_m": 1.82,
+      "test_acc_mean": 0.5439,
+      "test_acc_std": 0.0578,
+      "test_f1_mean": 0.5306,
+      "test_auc_mean": 0.8788,
+      "overfit_gap_mean": 0.0083,
+      "per_fold_acc": [
+        0.5938,
+        0.6429,
+        0.4732,
+        0.5402,
+        0.5045,
+        0.5089
+      ]
+    },
+    "efficientnet_b0": {
+      "params_m": 5.71,
+      "test_acc_mean": 0.5915,
+      "test_acc_std": 0.0463,
+      "test_f1_mean": 0.5796,
+      "test_auc_mean": 0.8924,
+      "overfit_gap_mean": 0.0001,
+      "per_fold_acc": [
+        0.6384,
+        0.625,
+        0.5179,
+        0.5491,
+        0.6384,
+        0.5804
+      ]
+    }
+  },
+  "best_backbone": "efficientnet_b0"
+}

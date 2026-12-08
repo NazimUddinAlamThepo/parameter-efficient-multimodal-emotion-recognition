@@ -1,0 +1,132 @@
+{
+  "model": "AudioCRNN (Conv frontend + BiGRU + attention pooling, WD=5e-4, gap-aware checkpoint selection), 6-fold actor-based CV",
+  "n_folds": 6,
+  "fold_size_actors": 4,
+  "seed": 42,
+  "test_acc_mean": 0.5164,
+  "test_acc_std": 0.0416,
+  "test_f1_mean": 0.4812,
+  "test_f1_std": 0.0319,
+  "test_auc_mean": 0.8514,
+  "test_auc_std": 0.0196,
+  "overfit_gap_mean": -0.0183,
+  "overfit_gap_std": 0.0551,
+  "pooled_acc": 0.5164,
+  "pooled_f1": 0.4956,
+  "per_fold": [
+    {
+      "fold": 0,
+      "test_actors": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "val_actors": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "test_acc": 0.5714,
+      "test_f1": 0.5323,
+      "test_auc": 0.8763,
+      "overfit_gap": -0.132
+    },
+    {
+      "fold": 1,
+      "test_actors": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "val_actors": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "test_acc": 0.5759,
+      "test_f1": 0.5096,
+      "test_auc": 0.8776,
+      "overfit_gap": -0.0012
+    },
+    {
+      "fold": 2,
+      "test_actors": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "val_actors": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "test_acc": 0.4911,
+      "test_f1": 0.4868,
+      "test_auc": 0.8462,
+      "overfit_gap": -0.0214
+    },
+    {
+      "fold": 3,
+      "test_actors": [
+        13,
+        14,
+        15,
+        16
+      ],
+      "val_actors": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "test_acc": 0.5045,
+      "test_f1": 0.4644,
+      "test_auc": 0.8319,
+      "overfit_gap": -0.0036
+    },
+    {
+      "fold": 4,
+      "test_actors": [
+        17,
+        18,
+        19,
+        20
+      ],
+      "val_actors": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "test_acc": 0.4732,
+      "test_f1": 0.4443,
+      "test_auc": 0.8273,
+      "overfit_gap": 0.0005
+    },
+    {
+      "fold": 5,
+      "test_actors": [
+        21,
+        22,
+        23,
+        24
+      ],
+      "val_actors": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "test_acc": 0.4821,
+      "test_f1": 0.4495,
+      "test_auc": 0.8491,
+      "overfit_gap": 0.0482
+    }
+  ]
+}

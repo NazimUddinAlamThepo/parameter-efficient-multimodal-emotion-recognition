@@ -1,0 +1,50 @@
+{
+  "model": "Tuned lightweight audio -- EfficientNet-B0 over [log-mel, delta, delta-delta], FULL backbone fine-tuned, 90-epoch cosine schedule, reduced regularization.",
+  "changes_from_previous": [
+    "3 input channels now [mel, delta, delta2] instead of 3 identical mel copies (zero param cost)",
+    "full backbone unfrozen (was last 3 of 9 blocks)",
+    "EPOCHS 45->90, PATIENCE 8->14 (fold 0 was still improving at the old cap)",
+    "mixup 0.2->0.1, dropout 0.4->0.3, backbone weight decay 3e-3->1e-3 (gap was ~0)",
+    "cosine annealing instead of ReduceLROnPlateau"
+  ],
+  "n_folds": 6,
+  "seed": 42,
+  "params_m": 5.71,
+  "test_acc_mean": 0.599,
+  "test_acc_std": 0.0449,
+  "test_f1_mean": 0.5888,
+  "test_auc_mean": 0.8968,
+  "test_auc_std": 0.0229,
+  "overfit_gap_mean": 0.1138,
+  "overfit_gap_std": 0.159,
+  "per_fold_acc": [
+    0.6071,
+    0.6518,
+    0.6027,
+    0.5268,
+    0.6473,
+    0.558
+  ],
+  "progression": {
+    "audio_crnn_scratch": {
+      "params_m": 0.91,
+      "test_acc": 0.5164
+    },
+    "mobilenet_v3_small": {
+      "params_m": 1.82,
+      "test_acc": 0.5439
+    },
+    "efficientnet_b0_last3": {
+      "params_m": 5.71,
+      "test_acc": 0.5915
+    },
+    "efficientnet_b0_tuned": {
+      "params_m": 5.71,
+      "test_acc": 0.599
+    },
+    "wav2vec2": {
+      "params_m": 95.48,
+      "test_acc": 0.6897
+    }
+  }
+}

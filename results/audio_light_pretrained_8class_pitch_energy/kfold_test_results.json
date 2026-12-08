@@ -1,0 +1,41 @@
+{
+  "task": "8-class RAVDESS (neutral restored) -- EfficientNet-B0-pretrained CNN on log-mel, fused with an explicit pitch+voiced+energy prosody contour before the GRU (+3 channels/timestep). Same hyperparameters as the pitch-only run (results/audio_light_pretrained_8class_pitch), only the energy channel was added.",
+  "n_folds": 6,
+  "seed": 42,
+  "prior_attempts_for_comparison": {
+    "baseline_8class": {
+      "test_acc_mean": 0.5521,
+      "test_acc_std": 0.0418,
+      "test_auc_mean": 0.8913
+    },
+    "delta_delta2_8class": {
+      "test_acc_mean": 0.5444,
+      "test_acc_std": 0.0392,
+      "test_auc_mean": 0.8802
+    },
+    "pitch_only_8class": {
+      "test_acc_mean": 0.5694,
+      "test_acc_std": 0.0504,
+      "test_auc_mean": 0.8971
+    }
+  },
+  "backbones": {
+    "efficientnet_b0": {
+      "params_m": 5.71,
+      "test_acc_mean": 0.5597,
+      "test_acc_std": 0.0604,
+      "test_f1_mean": 0.5449,
+      "test_auc_mean": 0.8933,
+      "overfit_gap_mean": -0.0041,
+      "per_fold_acc": [
+        0.5583,
+        0.65,
+        0.4542,
+        0.525,
+        0.5917,
+        0.5792
+      ]
+    }
+  },
+  "best_backbone": "efficientnet_b0"
+}

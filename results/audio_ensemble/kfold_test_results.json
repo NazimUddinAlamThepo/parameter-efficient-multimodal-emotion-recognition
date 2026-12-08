@@ -1,0 +1,44 @@
+{
+  "method": "Soft-voting ensemble + test-time augmentation over already-trained lightweight audio models. Pure inference, no retraining.",
+  "best_combo": [
+    "effnet",
+    "effnet_tuned"
+  ],
+  "voting": "geo",
+  "tta_views": 5,
+  "n_folds": 6,
+  "test_acc_mean": 0.6637,
+  "test_acc_std": 0.0435,
+  "test_auc_mean": 0.9231,
+  "test_f1_mean": 0.6544,
+  "progression": {
+    "audio_crnn_scratch": {
+      "params_m": 0.91,
+      "test_acc": 0.5164
+    },
+    "mobilenet_v3_small": {
+      "params_m": 1.82,
+      "test_acc": 0.5439
+    },
+    "effnet_b0_last3": {
+      "params_m": 5.71,
+      "test_acc": 0.5915
+    },
+    "effnet_b0_tuned": {
+      "params_m": 5.71,
+      "test_acc": 0.5997
+    },
+    "ensemble_no_tta": {
+      "params_m": 11.42,
+      "test_acc": 0.6399
+    },
+    "ensemble_tta_geo": {
+      "params_m": 11.42,
+      "test_acc": 0.6637
+    },
+    "wav2vec2_reference": {
+      "params_m": 95.48,
+      "test_acc": 0.6897
+    }
+  }
+}

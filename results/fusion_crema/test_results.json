@@ -1,0 +1,33 @@
+{
+  "dataset": "CREMA-D",
+  "model": "Joint fine-tuning -- VisualCRNN + EffAudioNet + Concat head",
+  "protocol": "single actor-independent split (65/13/13 actors), seed=42",
+  "n_classes": 6,
+  "classes": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad"
+  ],
+  "test_acc": 0.8225,
+  "test_f1": 0.8224,
+  "test_auc": 0.97,
+  "overfit_gap": -0.0017,
+  "ravdess_reference_same_recipe": {
+    "test_acc": 0.7939,
+    "test_auc": 0.9722,
+    "overfit_gap": -0.0046
+  },
+  "crema_unimodal": {
+    "audio": {
+      "test_acc": 0.6028,
+      "test_auc": 0.8809
+    },
+    "visual": {
+      "test_acc": 0.7005,
+      "test_auc": 0.9258
+    }
+  }
+}

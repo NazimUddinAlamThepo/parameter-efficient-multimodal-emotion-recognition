@@ -1,0 +1,70 @@
+{
+  "dataset": "CREMA-D",
+  "model": "EfficientNet-B0 (last-3-blocks fine-tuned) + BiGRU + attention pool",
+  "protocol": "6-fold actor-independent CV",
+  "n_folds": 6,
+  "seed": 42,
+  "n_classes": 6,
+  "classes": [
+    "angry",
+    "disgust",
+    "fear",
+    "happy",
+    "neutral",
+    "sad"
+  ],
+  "duration_s": 4.0,
+  "test_acc_mean": 0.5947,
+  "test_acc_std": 0.0205,
+  "test_f1_mean": 0.5899,
+  "test_auc_mean": 0.8824,
+  "overfit_gap_mean": -0.0159,
+  "single_split_reference": {
+    "test_acc": 0.6028,
+    "test_auc": 0.8809,
+    "overfit_gap": -0.0066
+  },
+  "ravdess_6fold_reference": {
+    "test_acc": 0.5915,
+    "test_auc": 0.8924,
+    "overfit_gap": 0.0001
+  },
+  "per_fold": [
+    {
+      "fold": 0,
+      "test_acc": 0.5648,
+      "test_auc": 0.8676,
+      "overfit_gap": -0.0008
+    },
+    {
+      "fold": 1,
+      "test_acc": 0.5923,
+      "test_auc": 0.8789,
+      "overfit_gap": -0.0386
+    },
+    {
+      "fold": 2,
+      "test_acc": 0.6198,
+      "test_auc": 0.8874,
+      "overfit_gap": -0.0097
+    },
+    {
+      "fold": 3,
+      "test_acc": 0.6111,
+      "test_auc": 0.8921,
+      "overfit_gap": 0.0059
+    },
+    {
+      "fold": 4,
+      "test_acc": 0.5715,
+      "test_auc": 0.884,
+      "overfit_gap": -0.0244
+    },
+    {
+      "fold": 5,
+      "test_acc": 0.6086,
+      "test_auc": 0.8842,
+      "overfit_gap": -0.0278
+    }
+  ]
+}

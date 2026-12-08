@@ -1,0 +1,23 @@
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large artefacts (not tracked: checkpoints, cached features, raw data)
+*.pth
+*.pt
+*.npz
+models/
+models_6class/
+experiments/cross_dataset_zeroshot_6class/output/
+visual_dataset/
+audio_wav/
+crema_visual/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
