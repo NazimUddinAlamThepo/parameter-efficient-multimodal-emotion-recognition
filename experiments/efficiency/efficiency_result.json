@@ -1,0 +1,19 @@
+{
+  "params_total": 17462994,
+  "params_visual_branch": 11671367,
+  "params_audio_branch": 5708676,
+  "params_fusion_head": 82951,
+  "params_unused_branch_classifiers": 4494,
+  "params_inference_path": 17458500,
+  "params_updated_in_joint_finetuning": 15923620,
+  "gflops_per_clip": 22.363,
+  "gflops_visual_branch": 21.769,
+  "gflops_audio_branch": 0.594,
+  "cpu": "AMD64 Family 25 Model 116 Stepping 1, AuthenticAMD",
+  "latency_ms_cpu_fp32": 79.3,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "latency_ms_gpu_fp32": 13.3,
+  "latency_ms_gpu_fp16_autocast": 15.92,
+  "peak_gpu_memory_mb_inference": 116.8,
+  "torch": "2.11.0+cu128"
+}

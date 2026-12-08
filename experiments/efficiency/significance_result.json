@@ -1,0 +1,62 @@
+[
+  {
+    "comparison": "Joint fine-tuning vs frozen fusion (7-class)",
+    "mean_diff_points": 1.49,
+    "std_diff_points": 4.36,
+    "t_p": 0.4414,
+    "wilcoxon_p": 0.5,
+    "folds_improved": 3,
+    "folds_tied": 1,
+    "folds_worse": 2
+  },
+  {
+    "comparison": "Fusion vs visual only (7-class)",
+    "mean_diff_points": 16.0,
+    "std_diff_points": 10.08,
+    "t_p": 0.0115,
+    "wilcoxon_p": 0.0312,
+    "folds_improved": 6,
+    "folds_tied": 0,
+    "folds_worse": 0
+  },
+  {
+    "comparison": "Fusion vs audio only (7-class)",
+    "mean_diff_points": 20.24,
+    "std_diff_points": 4.44,
+    "t_p": 0.0001,
+    "wilcoxon_p": 0.0312,
+    "folds_improved": 6,
+    "folds_tied": 0,
+    "folds_worse": 0
+  },
+  {
+    "comparison": "Pitch-fused vs baseline fusion (8-class)",
+    "mean_diff_points": 1.04,
+    "std_diff_points": 1.91,
+    "t_p": 0.24,
+    "wilcoxon_p": 0.3125,
+    "folds_improved": 4,
+    "folds_tied": 1,
+    "folds_worse": 1
+  },
+  {
+    "comparison": "Pitch-fused vs baseline audio (8-class)",
+    "mean_diff_points": 1.74,
+    "std_diff_points": 4.24,
+    "t_p": 0.3624,
+    "wilcoxon_p": 0.5625,
+    "folds_improved": 4,
+    "folds_tied": 0,
+    "folds_worse": 2
+  },
+  {
+    "comparison": "EfficientNet-B0 vs MobileNetV3-S audio",
+    "mean_diff_points": 4.76,
+    "std_diff_points": 5.26,
+    "t_p": 0.0772,
+    "wilcoxon_p": 0.0938,
+    "folds_improved": 5,
+    "folds_tied": 0,
+    "folds_worse": 1
+  }
+]

@@ -16,6 +16,7 @@ thesis can be traced to the cell that produced it.
 
 - [Final thesis book (PDF)](docs/Thesis_Book_2003099.pdf)
 - [Final review report: review comments, revisions and additional experiments (PDF)](docs/Final_Review_Report_Revisions.pdf)
+- [Journal paper manuscript (PDF)](docs/Journal_Paper_2003099.pdf)
 
 ---
 
@@ -52,7 +53,7 @@ the base paper's architecture (Mocanu et al., 2023: ≥ 56.24M). The full analys
 ## 3. Repository structure
 
 ```
-docs/             final thesis book and final review report (PDF)
+docs/             final thesis book, final review report and journal manuscript (PDF)
 notebooks/
   01_data_preparation/        modality separation, face-frame extraction, audio extraction, metadata
   02_unimodal_training/       visual branch, audio branches (scratch CRNN, EfficientNet-B0, Wav2Vec2)
@@ -89,9 +90,11 @@ The `*_run.log` files next to each notebook are the console logs of the runs tha
 | 1. Unseen emotion | `experiments/unseen_emotion/unseen_emotion_experiment.py` | The 96 neutral clips (576 predictions over 6 folds) are mapped mainly to *calm* (46.7%) and *sad* (34.2%), never to *happy* (0/576). |
 | 2. Cross-dataset zero-shot | `experiments/cross_dataset_zeroshot_6class/cross_dataset_faithful.py` | RAVDESS 6-class CV accuracy 0.792; zero-shot CREMA-D accuracy 0.448 ± 0.012 (44,646 predictions). |
 | 3. Preprocessing analysis | `experiments/preprocessing_analysis/preprocessing_analysis.py` | Normalised input lies in [-2.12, 2.64]; the clamp in the attention mask cancels the 1.15 eye/mouth boost. |
+| Computational cost | `experiments/efficiency/efficiency_measurement.py` | 17.46M parameters (15.92M updated in joint fine-tuning), 22.4 GFLOPs per clip, 13.3 ms on an RTX 4050 Laptop GPU, 79.3 ms on CPU. |
+| Significance tests | `experiments/efficiency/significance_tests.py` | Fusion beats each single modality in 6/6 folds (paired t-test p = 0.012 vs visual, p < 0.001 vs audio); the smaller ablation differences are not significant with 6 folds. |
 
-The full write-up is in `experiments/additional_experiments_report/Additional_Experiments_Report.pdf`. Experiment 3
-needs no data or GPU. Experiment 1 needs the trained checkpoints (see Section 6).
+The full write-up of Experiments 1–3 is in `experiments/additional_experiments_report/Additional_Experiments_Report.pdf`.
+Experiment 3, the cost measurement and the significance tests need no data or checkpoints. Experiment 1 needs the trained checkpoints (see Section 6).
 
 ## 5. Setup
 
